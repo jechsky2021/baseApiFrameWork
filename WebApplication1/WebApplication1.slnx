@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Common/Common.csproj" />
+  <Project Path="DataAccess/DataAccess.csproj" />
+  <Project Path="DTO/DTO.csproj" />
+  <Project Path="ProfessionalLogic/ProfessionalLogic.csproj" />
+  <Project Path="WebApplication1/WebApplication1.csproj" />
+</Solution>
